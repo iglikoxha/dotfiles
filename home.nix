@@ -27,6 +27,7 @@
     bat # cat with syntax highlighting
     fzf # fuzzy finder
     jq # JSON processor
+    gh # GitHub CLI (log in once per machine: `gh auth login`)
 
     # editor (LazyVim)
     neovim
